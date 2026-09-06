@@ -1,7 +1,6 @@
 ## Hi there! I'm Christian Oliveira 👋
 
-- 👩🏻‍💻 Fullstack at AIsolutions
-- 💻 Owner of COSSoftware
+- 👩🏻‍💻 Senior Software Engineer
 - 🟢🟡 🇧🇷  Brazil
 - 😄 Pronouns: he/him
 - 🍏 Vegetarian
