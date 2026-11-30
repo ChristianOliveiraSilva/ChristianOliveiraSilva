@@ -1,6 +1,6 @@
 # Christian de Oliveira Silva
 
-Senior software engineer in Três Lagoas, MS. Founder of COS Software. I take a system from discovery through production: design, code, release, and the fix after someone actually uses it.
+Senior software engineer. I take a system from discovery through production: design, code, release, and the fix after someone actually uses it.
 
 ## Languages
 
@@ -8,7 +8,7 @@ Senior software engineer in Três Lagoas, MS. Founder of COS Software. I take a 
 TypeScript · JavaScript · React · Node.js · Python · Django · PostgreSQL · CSS
 
 **I have also worked with**  
-PHP · Laravel · Vue · Java · C# · Go · jQuery · SQL · Power BI · n8n
+PHP · Laravel · Vue · Angular · Next.js · jQuery · Bootstrap · Sass · Java · Kotlin · C# · C · C++ · Go · Dart · Flutter · SQL · MySQL · SQL Server · Oracle · MongoDB
 
 ## Techniques
 
