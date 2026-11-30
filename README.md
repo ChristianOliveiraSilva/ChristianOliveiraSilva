@@ -1,61 +1,52 @@
 # Christian de Oliveira Silva
 
-Engenheiro de software sênior em Três Lagoas, MS. Fundador da COS Software. Entrego o sistema do levantamento até a produção: desenho, código, publicação e o ajuste depois que alguém usa de verdade.
+Senior software engineer in Três Lagoas, MS. Founder of COS Software. I take a system from discovery through production: design, code, release, and the fix after someone actually uses it.
 
-## Linguagens
+## Languages
 
-**No dia a dia**  
+**Day to day**  
 TypeScript · JavaScript · React · Node.js · Python · Django · PostgreSQL · CSS
 
-**Também já trabalhei**  
+**I have also worked with**  
 PHP · Laravel · Vue · Java · C# · Go · jQuery · SQL · Power BI · n8n
 
-## Técnicas
+## Techniques
 
-- Interface web em React e TypeScript
-- API e microsserviço em Node.js, Python e Django
-- Autenticação, fila e retentativa quando a integração falha
-- Pipeline e API sobre dado público
-- Modernização de sistema legado em Laravel e Vue
-- Teste automatizado em PHP, JavaScript e jQuery
-- Painel e automação com Power BI e n8n
+- Web interfaces in React and TypeScript
+- APIs and microservices in Node.js, Python, and Django
+- Authentication, queues, and retries when an integration fails
+- Pipelines and APIs over public-sector data
+- Modernizing legacy systems in Laravel and Vue
+- Automated tests in PHP, JavaScript, and jQuery
+- Dashboards and automation with Power BI and n8n
 
-## Feitos
+## Work
 
-- **80+** sistemas entregues pela COS Software, para **15** clientes, em **7** estados
-- **60** freelas concluídos desde 2019, nota média **4,9** e **42** recomendações
-
-**Produto**
-
-- Interfaces de cadastro de fornecedor, oportunidade de licitação, RFP/RFQ e documento, em React e TypeScript
-- Microsserviços de onboarding, solicitação eletrônica e acompanhamento de resultado, em Python e Django
-- Diário oficial, avaliação de servidor, publicação de ato e auditoria de contas públicas
-- Pipeline e API de gasto público, em Python e Node.js, e modernização do que já rodava em Laravel e Vue
-- Gestão de box de CrossFit: atleta, agenda, ranking de prova e campeonato, com API de terceiros
-- CRM em Laravel Nova para cliente internacional, com fluxo e tela de administração
-- Framework PHP de acesso de cliente, do legado até Laravel, com iniciativa multilíngue e teste automatizado
-
-**Contrato**
-
-- API de apólice e aviso de sinistro, com autenticação e fila de retentativa
-- Três unidades de uma rede de clínicas no mesmo painel, em React e Django
-- API de pedidos entre loja e estoque, com reprocessamento quando a nota falhava
-- Portal do aluno em Django, com matrícula, aula e certificado, sem planilha paralela
-- Grade de jogos, odds e área de quem aposta
-- Leitor do Hacker News, com API própria em cima do feed público
-- Checkout, cálculo de frete e baixa de estoque
-- Cadastro interno em Laravel, com permissão por papel e exportação para planilha
-- Trilha prática de Python, Power BI e n8n
-
-**Repositório público**
-
-- API de assinatura digital de PDF, com JWT, criptografia e verificação de integridade
-- Aplicação WebRTC para apresentação no IFMS: offer, answer, ICE, STUN, TURN e data channel
-- Servidor TCP em C# que executa só comando autorizado, com token
-- Cliente RabbitMQ com interface, publicando e consumindo fila em tempo real
-- Microframework PHP para API, instalável pelo Composer
-- Monitor de CPU, processo e serviço de um servidor
-- Diagrama gerado a partir do banco
-- Layout de loja customizável, encurtador de link, upload rápido, editor rich text, leitor de QR e app de loja em Flutter
+- **80+** systems delivered by COS Software, for **15** clients, across **7** states
+- **60** freelance projects completed since 2019, average rating **4.9**, and **42** recommendations
+- Vendor registration, bid opportunities, RFP/RFQ, and document interfaces, in React and TypeScript
+- Onboarding, electronic request, and results-tracking microservices, in Python and Django
+- Official gazette, civil-servant evaluation, act publication, and public-accounts audit
+- Public-spending pipelines and APIs, in Python and Node.js, plus modernization of what was already running in Laravel and Vue
+- CrossFit box management: athletes, schedule, workout ranking, and championships, with third-party APIs
+- CRM in Laravel Nova for an international client, with admin flows and screens
+- Client-access PHP framework, from legacy through Laravel, with a multilingual effort and automated tests
+- Policy and claim-notice API, with authentication and a retry queue
+- Three units of a clinic network on the same dashboard, in React and Django
+- Order API between a store and its warehouse, with reprocessing when the invoice failed
+- Student portal in Django, with enrollment, classes, and certificates, and no side spreadsheet
+- Match board, odds, and bettor area
+- Hacker News reader, with its own API on top of the public feed
+- Checkout, shipping calculation, and stock write-off
+- Internal Laravel registry, with role-based permissions and spreadsheet export
+- Hands-on track in Python, Power BI, and n8n
+- PDF digital-signature API, with JWT, cryptography, and integrity checks
+- WebRTC app for a presentation at IFMS: offer, answer, ICE, STUN, TURN, and a data channel
+- C# TCP server that runs only allowlisted commands, with a token
+- RabbitMQ client with a UI, publishing to and consuming from a queue in real time
+- PHP microframework for APIs, installable through Composer
+- Server CPU, process, and service monitor
+- Diagram generated from a database
+- Customizable store layout, link shortener, fast upload, rich-text editor, QR reader, and a store app in Flutter
 
 [LinkedIn](https://www.linkedin.com/in/christian-oliveira-silva) · [Blog](https://blogdochris.com.br/) · [99Freelas](https://www.99freelas.com.br/user/christian-oliveira-silva)
